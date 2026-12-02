@@ -38,22 +38,22 @@ Total: **82,229** lines of code across **345** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 95,089 · **Forks**: 8,097 · **Open issues**: 292 · **Contributors**: 65
+- **Stars**: 95,203 · **Forks**: 8,107 · **Open issues**: 289 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 152 · **Open PRs**: 244 · **Closed issues**: 151 · **Open issues**: 141 · **Commits**: 918
+- **Releases**: 9 · **Merged PRs**: 152 · **Open PRs**: 238 · **Closed issues**: 149 · **Open issues**: 140 · **Commits**: 918
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-06 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-11 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-03 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-05 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-07 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-12 | 9 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for Understand-Anything lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:49:29Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:58:50Z._
