@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 817226,
       "digest": "sha256:a39024f1599641b75bb1e872c01d334e7af75ba35f59cc4666a44ebaa5b62da7",
-      "download_count": 8,
+      "download_count": 125,
       "created_at": "2026-12-15T19:58:22Z",
       "updated_at": "2026-12-15T19:58:24Z",
       "browser_download_url": "https://github.com/KnowifyLab/Understand-Anything/releases/download/v2.10.1/understand-anything-viewer.tgz"
