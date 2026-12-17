@@ -14,15 +14,15 @@ x install Understand-Anything
 
 ## Code insight
 
-Total: **89,217** lines of code across **397** files in the top 5 languages.
+Total: **92,571** lines of code across **424** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 35,718 | 2,728 | 4,514 | 248 |
-| JavaScript | 22,603 | 1,906 | 2,083 | 81 |
-| Yaml | 9,618 | 0 | 2,570 | 4 |
-| Tsx | 7,913 | 431 | 705 | 40 |
-| Json | 7,194 | 0 | 2 | 24 |
+| TypeScript | 37,586 | 2,769 | 4,672 | 258 |
+| JavaScript | 23,671 | 1,883 | 2,140 | 95 |
+| Yaml | 9,660 | 0 | 2,578 | 4 |
+| Tsx | 7,914 | 431 | 706 | 40 |
+| Json | 7,577 | 0 | 2 | 27 |
 
 ## Source
 
@@ -32,34 +32,34 @@ Total: **89,217** lines of code across **397** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.10.1` (2026-12-15)
-- **Last commit**: 2026-12-16
+- **Latest**: `v2.10.6` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 96,644 · **Forks**: 8,214 · **Open issues**: 295 · **Contributors**: 72
+- **Stars**: 96,722 · **Forks**: 8,215 · **Open issues**: 295 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 177 · **Open PRs**: 244 · **Closed issues**: 158 · **Open issues**: 137 · **Commits**: 1082
+- **Releases**: 12 · **Merged PRs**: 191 · **Open PRs**: 232 · **Closed issues**: 160 · **Open issues**: 135 · **Commits**: 1188
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [understand-anything-viewer.tgz](https://github.com/Lum1104/Understand-Anything/releases/download/v2.10.1/understand-anything-viewer.tgz) | 798.1 KiB | `native/unknown` |
+| [understand-anything-viewer.tgz](https://github.com/Lum1104/Understand-Anything/releases/download/v2.10.6/understand-anything-viewer.tgz) | 799.5 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for Understand-Anything lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:57:32Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:07:03Z._
