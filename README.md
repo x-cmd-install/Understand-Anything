@@ -14,14 +14,14 @@ x install Understand-Anything
 
 ## Code insight
 
-Total: **92,571** lines of code across **424** files in the top 5 languages.
+Total: **92,839** lines of code across **425** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 37,586 | 2,769 | 4,672 | 258 |
+| TypeScript | 37,657 | 2,770 | 4,673 | 258 |
 | JavaScript | 23,671 | 1,883 | 2,140 | 95 |
 | Yaml | 9,660 | 0 | 2,578 | 4 |
-| Tsx | 7,914 | 431 | 706 | 40 |
+| Tsx | 8,111 | 436 | 717 | 41 |
 | Json | 7,577 | 0 | 2 | 27 |
 
 ## Source
@@ -38,22 +38,22 @@ Total: **92,571** lines of code across **424** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 96,722 · **Forks**: 8,215 · **Open issues**: 295 · **Contributors**: 81
+- **Stars**: 96,863 · **Forks**: 8,227 · **Open issues**: 295 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 191 · **Open PRs**: 232 · **Closed issues**: 160 · **Open issues**: 135 · **Commits**: 1188
+- **Releases**: 12 · **Merged PRs**: 196 · **Open PRs**: 233 · **Closed issues**: 160 · **Open issues**: 135 · **Commits**: 1201
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-18 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-20 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-22 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-27 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-18 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for Understand-Anything lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:07:03Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:01:17Z._
